@@ -5,8 +5,8 @@ Table of contents:
 1. [Reading and editing](https://github.com/VasiliBaranov/packing-generation/wiki/Compilation#1-reading-and-editing)
 2. [Compiling and linking](https://github.com/VasiliBaranov/packing-generation/wiki/Compilation#2-compiling-and-linking)
 3. [Recommended workflow for Windows](https://github.com/VasiliBaranov/packing-generation/wiki/Compilation#3-recommended-workflow-at-least-for-windows)
-4. [Enabling special features](https://github.com/VasiliBaranov/packing-generation/wiki/Compilation#3-enabling-special-features)
-5. [Running tests](https://github.com/VasiliBaranov/packing-generation/wiki/Compilation#3-running-tests)
+4. [Enabling special features](https://github.com/VasiliBaranov/packing-generation/wiki/Compilation#4-enabling-special-features)
+5. [Running tests](https://github.com/VasiliBaranov/packing-generation/wiki/Compilation#5-running-tests)
 
 # 1. Reading and editing #
 
@@ -22,7 +22,7 @@ shipped with the project. Some parts of the code use Gnu Scientific Library and 
 optional and guarded with defines.
 
 For compiling for MPI you need to declare a special define in compiler options, PARALLEL
-(see README.txt), as done in \_ParallelIccDebug and \_ParallelIccRelease. For compiling on
+(see [README.md](https://github.com/VasiliBaranov/packing-generation)), as done in \_ParallelIccDebug and \_ParallelIccRelease. For compiling on
 Windows you need to declare a special define in compiler options, WINDOWS, as done in Visual Studio
 projects.
 
@@ -69,13 +69,13 @@ need these steps only if you would like to make them work eventually.
 
 ## 4.1. Gnu Scientific Library (GSL) ##
 
-It is used in _ConjugateGradient_ generation algorithms (see _-cja_ option in README.txt).
+It is used in _ConjugateGradient_ generation algorithms (see _-cja_ option in [README.md](https://github.com/VasiliBaranov/packing-generation)).
 Install GSL on a local machine, update Visual Studio projects, Eclipse projects or makefiles manually
 to point to GSL header files and libraries. Add GSL\_AVAILABLE define in compiler options.
 
 ## 4.2. LAPACK ##
 
-It is used in _hessian_ calculation postprocessing (see _-hessian_ option in README.txt).
+It is used in _hessian_ calculation postprocessing (see _-hessian_ option in [README.md](https://github.com/VasiliBaranov/packing-generation)).
 Install LAPACK on a local machine, update Visual Studio projects, Eclipse projects or makefiles
 manually to point to LAPACK header files and libraries. Add LAPACK\_AVAILABLE define in compiler
 options.
