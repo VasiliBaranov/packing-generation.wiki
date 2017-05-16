@@ -37,7 +37,8 @@ Folders \_ParallelIccDebug and \_ParallelIccRelease contain makefiles for buildi
 
 ## 2.3. Visual Studio ##
 
-Just open the Visual Studio solution and run the needed build configuration
+Just open the Visual Studio solution and run the needed build configuration. 
+Shall compile with Visual Studio 2010-2017.
 
 ## 2.4. Eclipse CDT or PDT ##
 
